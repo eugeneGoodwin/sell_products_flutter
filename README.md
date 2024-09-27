@@ -1,6 +1,6 @@
 # sell_products_flutter
 
-A new Flutter project.
+Mobile application for selling any products. It implemented on Flutter(Dart) in accordance with Clean Architecture: data, domain and presentation layers, with using Bloc(Architecture Presentaion Layer), GetIt(DI), Dio, Floor and monads(Dartz).
 
 ## Getting Started
 
